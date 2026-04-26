@@ -1,0 +1,87 @@
+{
+  "title": "100 DAY FOCUS",
+  "start_date": "2026-03-26",
+  "total_days": 100,
+  "goal_text": "Ooo Janda Eeee",
+  "theme": "neon",
+  "width": 1920,
+  "height": 1080,
+  "font": "font.ttf",
+  "output_name": "wallpaper",
+  "set_wallpaper": true,
+  "auto_update_time": "08:00",
+  "background_image": "C:/Users/lenovo/Downloads/TopGun Maverick.jpg",
+  "use_background_image": true,
+  "shuffle_theme_daily": true,
+  "show_panel": false,
+  "panel_opacity": 25,
+  "show_lines": false,
+  "use_subject_overlay": false,
+  "subject_image": "",
+  "subject_layout": {
+    "x": 50,
+    "y": 50,
+    "width": 35
+  },
+  "show_elements": {
+    "title": false,
+    "number": true,
+    "subtitle": false,
+    "progress_bar": false,
+    "percent": false,
+    "goal": true
+  },
+  "element_positions": {
+    "title": {
+      "x": 50.0,
+      "y": 27.0
+    },
+    "number": {
+      "x": 50.0,
+      "y": 4.0
+    },
+    "subtitle": {
+      "x": 50.0,
+      "y": 51.0
+    },
+    "progress_bar": {
+      "x": 50.0,
+      "y": 61.0
+    },
+    "percent": {
+      "x": 50.0,
+      "y": 66.0
+    },
+    "goal": {
+      "x": 50.0,
+      "y": 81.9
+    }
+  },
+  "element_sizes": {
+    "title": {
+      "scale": 100.0
+    },
+    "number": {
+      "scale": 100.0
+    },
+    "subtitle": {
+      "scale": 100.0
+    },
+    "progress_bar": {
+      "width": 100.0,
+      "height": 100.0
+    },
+    "percent": {
+      "scale": 100.0
+    },
+    "goal": {
+      "scale": 300.0
+    }
+  },
+  "panel_layout": {
+    "x": 50.0,
+    "y": 52.0,
+    "width": 62.0,
+    "height": 59.0
+  }
+}
